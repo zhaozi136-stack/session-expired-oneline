@@ -12,7 +12,9 @@ The line:
 
 > Your session has expired, please log in again. It left without saying goodbye, took your unsaved work with it, and is already logged in somewhere else — with someone who actually saves.
 
-185 characters, one line.
+185 characters, one line. Setup first, sting last: the session
+walks out like a partner, takes the unsaved work, and moves on
+to someone who actually saves.
 
 ## Run it
 
